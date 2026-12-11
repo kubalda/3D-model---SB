@@ -1,4 +1,8 @@
-# dwg2web
+# dwg2web – 3D model SB
+
+**Program pro Windows:** [stáhnout dwg2web-windows.zip](https://github.com/kubalda/3D-model---SB/releases/tag/dwg2web-windows)
+– rozbalit, spustit `dwg2web.exe`, přetáhnout výkres. Sestavuje se automaticky při každé změně
+ve větvi `main` (`.github/workflows/dwg2web-windows.yml`).
 
 Převede 3D výkres AutoCAD (DWG) na webovou 3D vizualizaci: glTF (`.glb`) a jeden
 samostatný HTML soubor s prohlížečem three.js.
